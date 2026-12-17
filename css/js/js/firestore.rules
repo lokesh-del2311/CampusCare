@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return get(/databases/$(database)/documents/profiles/$(request.auth.uid)).data; }
+    function isMainAdmin() { return signedIn() && me().role == 'mainAdmin'; }
+    function isDeptAdmin(dept) { return signedIn() && me().role == 'admin' && me().department == dept; }
+
+    match /profiles/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isMainAdmin());
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.role == 'student'
+        && request.resource.data.email == request.auth.token.email;
+      allow update: if signedIn() && (isMainAdmin() || (request.auth.uid == uid
+        && request.resource.data.role == resource.data.role
+        && request.resource.data.email == resource.data.email));
+      allow delete: if isMainAdmin();
+    }
+    match /complaints/{id} {
+      allow create: if signedIn()
+        && request.resource.data.studentUid == request.auth.uid
+        && request.resource.data.status == 'Pending'
+        && request.resource.data.department in ['College','Boys Hostel','Girls Hostel','Canteen']
+        && (request.resource.data.department != 'Boys Hostel' || me().hostel == 'Boys Hostel')
+        && (request.resource.data.department != 'Girls Hostel' || me().hostel == 'Girls Hostel');
+      allow read: if signedIn() && (resource.data.studentUid == request.auth.uid
+        || isMainAdmin() || isDeptAdmin(resource.data.department));
+      allow update: if signedIn() && (isMainAdmin() || isDeptAdmin(resource.data.department))
+        && request.resource.data.studentUid == resource.data.studentUid
+        && request.resource.data.department == resource.data.department;
+      allow delete: if isMainAdmin();
+    }
+    match /notices/{id} {
+      allow read: if signedIn();
+      allow create, update, delete: if isMainAdmin();
+    }
+    match /adminAssignments/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isMainAdmin());
+      allow write: if isMainAdmin();
+    }
+  }
+}
