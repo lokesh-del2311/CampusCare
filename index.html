@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Browser referrer policy -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>CampusCare | Government Polytechnic Sakoli</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="topline">
+    GOVERNMENT POLYTECHNIC SAKOLI
+    <span>CampusCare Support Portal</span>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#">
+      <span class="brand-mark">CC</span>
+      <span>
+        <b>CampusCare</b>
+        <small>Campus Complaint & Issue Tracker</small>
+      </span>
+    </a>
+
+    <nav id="nav">
+      <a href="#how">How it works</a>
+      <a href="#departments">Departments</a>
+      <button id="loginBtn" class="btn btn-primary">Sign in with Google</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">ONE PORTAL. EVERY CAMPUS ISSUE.</span>
+
+        <h1>Your campus.<br><em>Your voice.</em></h1>
+
+        <p>
+          Report a college, hostel or canteen issue.
+          Track its progress and get updates from the responsible team.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="heroLogin">
+            Get started <span>→</span>
+          </button>
+          <a class="text-link" href="#how">See how it works</a>
+        </div>
+
+        <div class="trust">
+          <span class="live-dot"></span>
+          Transparent complaint tracking for students
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-card main-art">
+          <div class="art-top">
+            <span class="pill">COMPLAINT STATUS</span>
+            <span class="dots">•••</span>
+          </div>
+
+          <div class="art-icon">✓</div>
+          <h3>Issue resolved</h3>
+          <p>Your complaint has been updated.</p>
+
+          <div class="progress">
+            <span></span>
+          </div>
+
+          <div class="art-foot">
+            <span>CC-2026-00124</span>
+            <b>100%</b>
+          </div>
+        </div>
+
+        <div class="floating-note">
+          <span class="note-icon">↗</span>
+          <span>
+            <b>Stay informed</b>
+            <small>Get status updates</small>
+          </span>
+        </div>
+
+        <div class="art-orbit"></div>
+      </div>
+    </section>
+
+    <section class="notice-wrap">
+      <div class="notice-label">
+        <span class="notice-bell">▣</span>
+        CAMPUS NOTICES
+      </div>
+
+      <div class="notice-track" id="noticeTrack">
+        <span>
+          Welcome to CampusCare — official campus complaint and notice portal.
+        </span>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="section-heading">
+        <span class="eyebrow">SIMPLE & TRANSPARENT</span>
+        <h2>From problem to solution.</h2>
+        <p>
+          Every complaint reaches the correct team based on the issue you report.
+        </p>
+      </div>
+
+      <div class="steps">
+        <article>
+          <span class="step-no">01</span>
+          <div class="step-icon">＋</div>
+          <h3>Report an issue</h3>
+          <p>
+            Choose the problem category, add details and attach a photo if needed.
+          </p>
+        </article>
+
+        <article>
+          <span class="step-no">02</span>
+          <div class="step-icon">◎</div>
+          <h3>Track progress</h3>
+          <p>
+            Get a unique complaint ID and see Pending, In Progress or Solved status.
+          </p>
+        </article>
+
+        <article>
+          <span class="step-no">03</span>
+          <div class="step-icon">✓</div>
+          <h3>Get it resolved</h3>
+          <p>
+            The responsible admin team updates the complaint and adds remarks.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section departments" id="departments">
+      <div class="section-heading">
+        <span class="eyebrow">ONE CAMPUS, FOUR SERVICE AREAS</span>
+        <h2>Where does your issue belong?</h2>
+        <p>
+          Your academic branch does not decide the complaint department.
+          The actual issue does.
+        </p>
+      </div>
+
+      <div class="dept-grid">
+        <div class="dept-card">
+          <span class="dept-symbol">⌂</span>
+          <h3>College</h3>
+          <p>
+            Classrooms, labs, library, electricity, water and campus facilities.
+          </p>
+        </div>
+
+        <div class="dept-card">
+          <span class="dept-symbol">▤</span>
+          <h3>Boys Hostel</h3>
+          <p>
+            Room maintenance, washrooms, water, Wi-Fi and hostel facilities.
+          </p>
+        </div>
+
+        <div class="dept-card">
+          <span class="dept-symbol">▥</span>
+          <h3>Girls Hostel</h3>
+          <p>
+            Room maintenance, washrooms, water, Wi-Fi and hostel facilities.
+          </p>
+        </div>
+
+        <div class="dept-card">
+          <span class="dept-symbol">♧</span>
+          <h3>Canteen</h3>
+          <p>
+            Food quality, hygiene, quantity, drinking water and cleanliness.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <span class="eyebrow">GOVERNMENT POLYTECHNIC SAKOLI</span>
+        <h2>Make campus better,<br>one report at a time.</h2>
+      </div>
+
+      <button class="btn btn-light" id="ctaLogin">
+        Sign in to continue →
+      </button>
+    </section>
+
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#">
+      <span class="brand-mark">CC</span>
+      <span>
+        <b>CampusCare</b>
+        <small>Government Polytechnic Sakoli</small>
+      </span>
+    </a>
+
+    <p>© 2026 CampusCare. Built for a better campus experience.</p>
+  </footer>
+
+  <!-- STUDENT PROFILE MODAL -->
+  <div class="modal hidden" id="profileModal">
+    <div class="modal-card">
+
+      <button class="close" id="closeProfile">×</button>
+
+      <span class="eyebrow">STUDENT PROFILE</span>
+      <h2>Complete your profile</h2>
+      <p class="muted">Use your college details to register once.</p>
+
+      <form id="profileForm" class="form-grid">
+
+        <label>
+          Full name
+          <input id="fullName" required placeholder="Enter full name">
+        </label>
+
+        <label>
+          Google email
+          <input id="email" type="email" disabled>
+        </label>
+
+        <label>
+          Enrollment number
+          <input id="enrollment" required placeholder="Unique enrollment number">
+        </label>
+
+        <label>
+          Roll number
+          <input id="roll" required placeholder="Enter roll number">
+        </label>
+
+        <label>
+          Branch
+          <select id="branch" required>
+            <option value="">Select branch</option>
+            <option>Computer Technology</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Electrical Engineering</option>
+            <option>Electronics and Communication Engineering</option>
+          </select>
+        </label>
+
+        <label>
+          Year
+          <select id="year" required>
+            <option value="">Select year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+          </select>
+        </label>
+
+        <label>
+          Student type
+          <select id="studentType" required>
+            <option value="">Select type</option>
+            <option>Day Scholar</option>
+            <option>Hosteller</option>
+          </select>
+        </label>
+
+        <label>
+          Gender
+          <select id="gender" required>
+            <option value="">Select gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+        </label>
+
+        <label class="full hidden" id="hostelField">
+          Hostel
+          <select id="hostel">
+            <option value="">Select hostel</option>
+            <option>Boys Hostel</option>
+            <option>Girls Hostel</option>
+          </select>
+        </label>
+
+        <button class="btn btn-primary full" type="submit">
+          Save profile
+        </button>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- MAIN APPLICATION -->
+  <div class="app-shell hidden" id="appShell">
+
+    <aside class="sidebar">
+
+      <a class="brand side-brand">
+        <span class="brand-mark">CC</span>
+        <span>
+          <b>CampusCare</b>
+          <small>Student portal</small>
+        </span>
+      </a>
+
+      <div class="side-user">
+        <div class="avatar" id="userAvatar">S</div>
+        <div>
+          <b id="sideName">Student</b>
+          <small id="sideBranch">Student</small>
+        </div>
+      </div>
+
+      <nav class="side-nav">
+
+        <button class="side-link active" data-view="overview">
+          ▦ <span>Overview</span>
+        </button>
+
+        <button class="side-link" data-view="newComplaint">
+          ＋ <span>New complaint</span>
+        </button>
+
+        <button class="side-link" data-view="myComplaints">
+          ▤ <span>My complaints</span>
+        </button>
+
+        <button class="side-link" data-view="notices">
+          ▣ <span>Notices</span>
+        </button>
+
+        <button class="side-link hidden" id="adminNav" data-view="admin">
+          ⚙ <span>Admin panel</span>
+        </button>
+
+      </nav>
+
+      <button class="side-logout" id="logoutBtn">
+        ↪ Sign out
+      </button>
+
+    </aside>
+
+    <section class="app-main">
+
+      <header class="app-top">
+        <div>
+          <span class="eyebrow">GOVERNMENT POLYTECHNIC SAKOLI</span>
+          <h2 id="viewTitle">Overview</h2>
+        </div>
+
+        <div class="top-user">
+          <span id="topEmail"></span>
+          <div class="avatar small-avatar" id="topAvatar">S</div>
+        </div>
+      </header>
+
+      <div class="app-content" id="appContent"></div>
+
+    </section>
+
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <!-- FIREBASE APPLICATION SCRIPT -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
